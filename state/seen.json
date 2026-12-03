@@ -84,6 +84,7 @@
  "kubernetes-sigs/kueue#20100": "2026-12-01T11:10:44+00:00",
  "kubernetes-sigs/kueue#20219": "2026-12-02T09:10:26+00:00",
  "kubernetes-sigs/kueue#20230": "2026-12-02T09:10:26+00:00",
+ "kubernetes-sigs/kueue#20340": "2026-12-03T11:46:54+00:00",
  "kubernetes/kubernetes#144319": "2026-11-19T01:28:33+00:00",
  "pgagroal/pgagroal#1111": "2026-11-21T23:58:27+00:00",
  "pgagroal/pgagroal#1119": "2026-11-29T18:15:41+00:00",
