@@ -26,6 +26,8 @@
  "kubernetes-sigs/gateway-api#5492": "2026-11-26T20:31:15+00:00",
  "kubernetes-sigs/gateway-api#5540": "2026-12-13T02:25:35+00:00",
  "kubernetes-sigs/gateway-api#5552": "2026-12-17T01:23:35+00:00",
+ "kubernetes-sigs/gateway-api#5553": "2026-12-17T19:25:24+00:00",
+ "kubernetes-sigs/gateway-api#5554": "2026-12-17T19:25:24+00:00",
  "kubernetes-sigs/jobset#1416": "2026-12-02T09:10:26+00:00",
  "kubernetes-sigs/jobset#1432": "2026-12-09T22:02:29+00:00",
  "kubernetes-sigs/karpenter#1691": "2026-12-08T22:11:19+00:00",
