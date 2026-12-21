@@ -35,6 +35,7 @@
  "kubernetes-sigs/karpenter#3745": "2026-12-11T03:42:03+00:00",
  "kubernetes-sigs/karpenter#3751": "2026-12-12T10:37:30+00:00",
  "kubernetes-sigs/karpenter#3775": "2026-12-16T10:10:42+00:00",
+ "kubernetes-sigs/karpenter#3789": "2026-12-21T05:23:44+00:00",
  "kubernetes-sigs/kind#4330": "2026-12-15T22:55:54+00:00",
  "kubernetes-sigs/kueue#19971": "2026-11-30T08:57:45+00:00",
  "kubernetes-sigs/kueue#20045": "2026-11-30T22:26:03+00:00",
