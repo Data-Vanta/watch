@@ -13,6 +13,7 @@
  "kubernetes-sigs/cluster-api#14619": "2026-12-08T22:11:19+00:00",
  "kubernetes-sigs/cluster-api#14659": "2026-12-18T08:30:24+00:00",
  "kubernetes-sigs/cluster-api#14663": "2026-12-19T18:56:05+00:00",
+ "kubernetes-sigs/cluster-api#14673": "2026-12-22T17:30:42+00:00",
  "kubernetes-sigs/cluster-api#6588": "2026-12-04T16:23:16+00:00",
  "kubernetes-sigs/cluster-api#7021": "2026-12-04T16:23:16+00:00",
  "kubernetes-sigs/cluster-api#8211": "2026-12-04T16:23:16+00:00",
@@ -23,6 +24,7 @@
  "kubernetes-sigs/controller-runtime#3715": "2026-12-10T10:20:54+00:00",
  "kubernetes-sigs/controller-runtime#3723": "2026-12-17T01:23:35+00:00",
  "kubernetes-sigs/controller-runtime#3727": "2026-12-18T19:52:56+00:00",
+ "kubernetes-sigs/controller-runtime#3732": "2026-12-22T17:30:42+00:00",
  "kubernetes-sigs/gateway-api#5540": "2026-12-13T02:25:35+00:00",
  "kubernetes-sigs/gateway-api#5552": "2026-12-17T01:23:35+00:00",
  "kubernetes-sigs/gateway-api#5553": "2026-12-17T19:25:24+00:00",
@@ -37,8 +39,6 @@
  "kubernetes-sigs/karpenter#3789": "2026-12-21T05:23:44+00:00",
  "kubernetes-sigs/kind#4330": "2026-12-15T22:55:54+00:00",
  "kubernetes-sigs/kind#4337": "2026-12-21T21:49:53+00:00",
- "kubernetes-sigs/kueue#20080": "2026-12-01T11:10:44+00:00",
- "kubernetes-sigs/kueue#20100": "2026-12-01T11:10:44+00:00",
  "kubernetes-sigs/kueue#20219": "2026-12-02T09:10:26+00:00",
  "kubernetes-sigs/kueue#20230": "2026-12-02T09:10:26+00:00",
  "kubernetes-sigs/kueue#20340": "2026-12-03T11:46:54+00:00",
@@ -123,6 +123,7 @@
  "pgmoneta/pgmoneta#2074": "2026-12-20T23:58:21+00:00",
  "pgmoneta/pgmoneta#2075": "2026-12-20T23:58:21+00:00",
  "pgmoneta/pgmoneta#2081": "2026-12-22T10:01:44+00:00",
+ "pgmoneta/pgmoneta#2085": "2026-12-22T17:30:42+00:00",
  "pgmoneta/pgmoneta_mcp#273": "2026-12-15T22:55:54+00:00",
  "pgmoneta/pgmoneta_mcp#282": "2026-12-19T14:45:10+00:00"
 }
