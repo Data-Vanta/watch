@@ -90,6 +90,7 @@
  "pgagroal/pgagroal#1227": "2026-12-19T14:45:10+00:00",
  "pgagroal/pgagroal#1240": "2026-12-21T13:29:45+00:00",
  "pgagroal/pgagroal#1242": "2026-12-21T21:49:53+00:00",
+ "pgagroal/pgagroal#1259": "2026-12-23T21:54:17+00:00",
  "pgexporter/pgexporter#738": "2026-12-04T07:26:27+00:00",
  "pgexporter/pgexporter#771": "2026-12-09T22:02:29+00:00",
  "pgexporter/pgexporter#813": "2026-12-18T02:12:43+00:00",
@@ -98,6 +99,8 @@
  "pgexporter/pgexporter#838": "2026-12-21T21:49:53+00:00",
  "pgexporter/pgexporter#843": "2026-12-23T16:58:57+00:00",
  "pgjdbc/pgjdbc#4573": "2026-12-17T01:23:35+00:00",
+ "pgjdbc/pgjdbc#4595": "2026-12-23T21:54:17+00:00",
+ "pgjdbc/pgjdbc#4596": "2026-12-23T21:54:17+00:00",
  "pgmoneta/pgmoneta#1817": "2026-12-04T07:26:27+00:00",
  "pgmoneta/pgmoneta#1819": "2026-12-04T07:26:27+00:00",
  "pgmoneta/pgmoneta#1820": "2026-12-04T07:26:27+00:00",
@@ -125,6 +128,7 @@
  "pgmoneta/pgmoneta#2092": "2026-12-23T02:53:33+00:00",
  "pgmoneta/pgmoneta#2093": "2026-12-23T16:58:57+00:00",
  "pgmoneta/pgmoneta#2094": "2026-12-23T16:58:57+00:00",
+ "pgmoneta/pgmoneta#2097": "2026-12-23T21:54:17+00:00",
  "pgmoneta/pgmoneta_mcp#273": "2026-12-15T22:55:54+00:00",
  "pgmoneta/pgmoneta_mcp#282": "2026-12-19T14:45:10+00:00"
 }
