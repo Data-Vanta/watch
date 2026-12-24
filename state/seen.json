@@ -40,7 +40,6 @@
  "kubernetes-sigs/karpenter#3803": "2026-12-24T09:18:06+00:00",
  "kubernetes-sigs/kind#4330": "2026-12-15T22:55:54+00:00",
  "kubernetes-sigs/kind#4337": "2026-12-21T21:49:53+00:00",
- "kubernetes-sigs/kueue#20340": "2026-12-03T11:46:54+00:00",
  "kubernetes-sigs/kueue#20440": "2026-12-04T23:30:26+00:00",
  "kubernetes-sigs/kueue#20446": "2026-12-05T13:53:18+00:00",
  "kubernetes-sigs/kueue#20452": "2026-12-05T21:51:35+00:00",
@@ -76,6 +75,7 @@
  "kubernetes-sigs/kueue#21486": "2026-12-21T13:29:45+00:00",
  "kubernetes-sigs/kueue#21489": "2026-12-21T13:29:45+00:00",
  "kubernetes-sigs/kueue#21537": "2026-12-21T21:49:53+00:00",
+ "kubernetes-sigs/kueue#21628": "2026-12-24T16:39:44+00:00",
  "kubernetes/kubernetes#103032": "2026-12-04T16:23:16+00:00",
  "kubernetes/kubernetes#125469": "2026-12-04T16:23:16+00:00",
  "kubernetes/kubernetes#73986": "2026-12-04T16:23:16+00:00",
@@ -132,5 +132,6 @@
  "pgmoneta/pgmoneta#2097": "2026-12-23T21:54:17+00:00",
  "pgmoneta/pgmoneta#2106": "2026-12-24T09:18:06+00:00",
  "pgmoneta/pgmoneta_mcp#273": "2026-12-15T22:55:54+00:00",
- "pgmoneta/pgmoneta_mcp#282": "2026-12-19T14:45:10+00:00"
+ "pgmoneta/pgmoneta_mcp#282": "2026-12-19T14:45:10+00:00",
+ "pgmoneta/pgmoneta_mcp#295": "2026-12-24T16:39:44+00:00"
 }
