@@ -1,5 +1,8 @@
 {
  "cybertec-postgresql/pgwatch#1687": "2026-12-08T22:11:19+00:00",
+ "cybertec-postgresql/pgwatch#1720": "2026-12-25T21:34:10+00:00",
+ "cybertec-postgresql/pgwatch#1721": "2026-12-25T21:34:10+00:00",
+ "cybertec-postgresql/pgwatch#1722": "2026-12-25T21:34:10+00:00",
  "kubernetes-sigs/cluster-api#14619": "2026-12-08T22:11:19+00:00",
  "kubernetes-sigs/cluster-api#14659": "2026-12-18T08:30:24+00:00",
  "kubernetes-sigs/cluster-api#14663": "2026-12-19T18:56:05+00:00",
@@ -28,6 +31,7 @@
  "kubernetes-sigs/karpenter#3803": "2026-12-24T09:18:06+00:00",
  "kubernetes-sigs/kind#4330": "2026-12-15T22:55:54+00:00",
  "kubernetes-sigs/kind#4337": "2026-12-21T21:49:53+00:00",
+ "kubernetes-sigs/kind#4346": "2026-12-25T21:34:10+00:00",
  "kubernetes-sigs/kueue#20440": "2026-12-04T23:30:26+00:00",
  "kubernetes-sigs/kueue#20446": "2026-12-05T13:53:18+00:00",
  "kubernetes-sigs/kueue#20452": "2026-12-05T21:51:35+00:00",
