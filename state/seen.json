@@ -32,7 +32,6 @@
  "kubernetes-sigs/kind#4330": "2026-12-15T22:55:54+00:00",
  "kubernetes-sigs/kind#4337": "2026-12-21T21:49:53+00:00",
  "kubernetes-sigs/kind#4346": "2026-12-25T21:34:10+00:00",
- "kubernetes-sigs/kueue#20440": "2026-12-04T23:30:26+00:00",
  "kubernetes-sigs/kueue#20446": "2026-12-05T13:53:18+00:00",
  "kubernetes-sigs/kueue#20452": "2026-12-05T21:51:35+00:00",
  "kubernetes-sigs/kueue#20475": "2026-12-06T02:57:05+00:00",
@@ -115,6 +114,7 @@
  "pgmoneta/pgmoneta#2115": "2026-12-25T01:56:15+00:00",
  "pgmoneta/pgmoneta#2116": "2026-12-25T01:56:15+00:00",
  "pgmoneta/pgmoneta#2129": "2026-12-25T16:29:57+00:00",
+ "pgmoneta/pgmoneta#2145": "2026-12-26T07:51:58+00:00",
  "pgmoneta/pgmoneta_mcp#273": "2026-12-15T22:55:54+00:00",
  "pgmoneta/pgmoneta_mcp#282": "2026-12-19T14:45:10+00:00",
  "pgmoneta/pgmoneta_mcp#295": "2026-12-24T16:39:44+00:00"
